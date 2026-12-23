@@ -1,0 +1,10 @@
+LICENCJA - ARC Raiders licznik knockow na stream
+
+1. Program mozesz za darmo pobierac, uzywac na swoich streamach i nagraniach
+   oraz przekazywac dalej innym streamerom - w niezmienionej postaci, razem z tym plikiem.
+2. Nie wolno sprzedawac programu ani pobierac oplat za jego udostepnianie.
+3. Mozesz zmieniac wyglad paska na wlasne potrzeby.
+4. Program jest dostarczany "tak jak jest", bez gwarancji. Autor nie odpowiada
+   za ewentualne problemy wynikajace z jego uzycia.
+5. ARC Raiders jest znakiem towarowym Embark Studios. Program jest nieoficjalnym,
+   fanowskim narzedziem i nie jest powiazany z Embark Studios.
